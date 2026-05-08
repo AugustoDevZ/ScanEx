@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\proceso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\proceso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\start.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\start.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\sinlicencia.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\sinlicencia.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\respuestas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\respuestas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\main.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\main.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\propiedades\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\propiedades\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\respuestas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\respuestas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\utils\\writefiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\utils\\writefiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|d:\\proyectos\\app escritorio wf c#\\vycocode\\v2\\vycocode\\vycocode\\xaml\\warnning.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0912B305-0B22-0EDB-7EDE-2E52EAF93D22}|vycocode\\vycocode.csproj|solutionrelative:vycocode\\xaml\\warnning.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 231,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Start.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Start.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Start.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Start.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Start.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-04T15:05:20.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sinlicencia.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Sinlicencia.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Sinlicencia.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Sinlicencia.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Sinlicencia.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-04T15:05:14.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Main.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Main.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Main.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Main.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T15:05:29.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Respuestas.xaml.cs",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Respuestas.xaml.cs",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Respuestas.xaml.cs",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Respuestas.xaml.cs",
+              "RelativeToolTip": "vycocode\\Xaml\\Respuestas.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:02:02.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Respuestas.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Respuestas.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Respuestas.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Respuestas.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Respuestas.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T15:01:59.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WriteFiles.cs",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Utils\\WriteFiles.cs",
+              "RelativeDocumentMoniker": "vycocode\\Utils\\WriteFiles.cs",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Utils\\WriteFiles.cs",
+              "RelativeToolTip": "vycocode\\Utils\\WriteFiles.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:00:27.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Propiedades\\AppSettings.cs",
+              "RelativeDocumentMoniker": "vycocode\\Propiedades\\AppSettings.cs",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Propiedades\\AppSettings.cs",
+              "RelativeToolTip": "vycocode\\Propiedades\\AppSettings.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwFAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:58:59.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Proceso.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Proceso.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Proceso.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Proceso.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Proceso.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T14:55:46.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Warnning.xaml",
+              "DocumentMoniker": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Warnning.xaml",
+              "RelativeDocumentMoniker": "vycocode\\Xaml\\Warnning.xaml",
+              "ToolTip": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\Xaml\\Warnning.xaml",
+              "RelativeToolTip": "vycocode\\Xaml\\Warnning.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T14:51:55.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

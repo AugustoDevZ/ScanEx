@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "0Wd/QTJvbbI=",
+  "success": true,
+  "projectFilePath": "D:\\proyectos\\App Escritorio WF C#\\vycocode\\v2\\vycocode\\vycocode\\ScanEx.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AUGUSTO RODRIGUEZ\\.nuget\\packages\\costura.fody\\6.0.0\\costura.fody.6.0.0.nupkg.sha512",
+    "C:\\Users\\AUGUSTO RODRIGUEZ\\.nuget\\packages\\fody\\6.8.2\\fody.6.8.2.nupkg.sha512",
+    "C:\\Users\\AUGUSTO RODRIGUEZ\\.nuget\\packages\\ookii.dialogs.wpf\\5.0.1\\ookii.dialogs.wpf.5.0.1.nupkg.sha512",
+    "C:\\Users\\AUGUSTO RODRIGUEZ\\.nuget\\packages\\system.codedom\\10.0.1\\system.codedom.10.0.1.nupkg.sha512",
+    "C:\\Users\\AUGUSTO RODRIGUEZ\\.nuget\\packages\\system.management\\10.0.1\\system.management.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,963 @@
+﻿<Window x:Class="PedidoUpdate.xamls.Main"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PedidoUpdate.xamls"
+        mc:Ignorable="d"
+        WindowStyle="None" 
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        Title="vycocode" Height="684" Width="1259">
+
+
+    <Window.Resources>
+        <Style x:Key="CardButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="187"/>
+            <Setter Property="Height" Value="214"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="CardBorder"
+                            Background="#1F2430"
+                            CornerRadius="20,0,20,20"
+                            BorderThickness="0">
+                            <Border.Effect>
+                                <DropShadowEffect Color="Black"
+                                              ShadowDepth="3"
+                                              BlurRadius="5"
+                                              Opacity="0.4"/>
+                            </Border.Effect>
+
+                            <ContentPresenter Margin="15"
+                                          HorizontalAlignment="Stretch"
+                                          VerticalAlignment="Stretch"/>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="CardBorder" Property="Background" Value="#2A3140"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="CardBorder" Property="Background" Value="#151A25"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Border 
+    CornerRadius="20" 
+    BorderBrush="#1A2D36" 
+    BorderThickness="2"
+    SnapsToDevicePixels="True"
+    Padding="0" RenderTransformOrigin="0.515,0.552" Margin="0,0,0,10">
+        <Border.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <LinearGradientBrush.RelativeTransform>
+                    <TransformGroup>
+                        <ScaleTransform CenterY="0.5" CenterX="0.5"/>
+                        <SkewTransform CenterX="0.5" CenterY="0.5"/>
+                        <RotateTransform Angle="51.71" CenterX="0.5" CenterY="0.5"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </LinearGradientBrush.RelativeTransform>
+                <GradientStop Color="#FF141420" Offset="1"/>
+                <GradientStop Color="#32343E" Offset="0"/>
+            </LinearGradientBrush>
+        </Border.Background>
+
+        <Grid RenderTransformOrigin="0.506,0.455" Margin="8,8,3,8" Cursor="Hand">
+            <GroupBox x:Name="gbxNavar" Header="" BorderThickness="0"
+              Margin="146,15,15,572"
+              Background="Transparent"
+              Padding="0"
+              UseLayoutRounding="False" AutomationProperties.Name="gbxHotbar">
+
+                <GroupBox.Template>
+                    <ControlTemplate TargetType="GroupBox">
+                        <Border CornerRadius="15"
+                        BorderBrush="Transparent"
+                        BorderThickness="2"
+                        SnapsToDevicePixels="True" AutomationProperties.Name="gbxNavar">
+
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <LinearGradientBrush.RelativeTransform>
+                                        <TransformGroup>
+                                            <ScaleTransform CenterX="0.5" CenterY="0.5"/>
+                                            <SkewTransform CenterX="0.5" CenterY="0.5"/>
+                                            <RotateTransform Angle="270" CenterX="0.5" CenterY="0.5"/>
+                                            <TranslateTransform/>
+                                        </TransformGroup>
+                                    </LinearGradientBrush.RelativeTransform>
+                                    <GradientStop Color="#1F232C" Offset="0"/>
+                                    <GradientStop Color="#45414B" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                        </Border>
+                    </ControlTemplate>
+                </GroupBox.Template>
+                <Button x:Name="btnAnuncios_Copiar1"
+                Background="Transparent"
+                BorderBrush="Transparent"
+                BorderThickness="1"
+                ToolTip="Inicio"
+                Cursor="Hand"
+                Padding="0"
+                Click="btnHome_Click" Height="45" Width="50">
+                    <Button.Template>
+                        <ControlTemplate TargetType="{x:Type Button}">
+                            <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+
+                    <Grid RenderTransformOrigin="0.5,0.5" Height="23" Width="23">
+                        <Path x:Name="IconAnuncios2"
+                        Data="M10,3 L3,9 L3,19 A2,2 0 0 0 5,21 H9 V13 H15 V21 H19 A2,2 0 0 0 21,19 V9 L14,3 Z"
+                        Stroke="#1BA1AB"
+                        StrokeThickness="1.8"
+                        StrokeEndLineCap="Round"
+                        StrokeStartLineCap="Round"
+                        Fill="Transparent"
+                        Stretch="Uniform" Cursor="Hand"/>
+                    </Grid>
+
+                </Button>
+            </GroupBox>
+
+            <GroupBox x:Name="gbxMapa" Header="" BorderThickness="0"
+            Margin="660,156,64,263"
+            Background="Transparent"
+            Padding="0"
+            UseLayoutRounding="False" AutomationProperties.Name="gbxHotbar">
+
+                <GroupBox.Template>
+                    <ControlTemplate TargetType="GroupBox">
+                        <Border CornerRadius="15"
+            BorderBrush="Transparent"
+            BorderThickness="2"
+            SnapsToDevicePixels="True" AutomationProperties.Name="gbxNavar">
+
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <LinearGradientBrush.RelativeTransform>
+                                        <TransformGroup>
+                                            <ScaleTransform CenterX="0.5" CenterY="0.5"/>
+                                            <SkewTransform CenterX="0.5" CenterY="0.5"/>
+                                            <RotateTransform Angle="270" CenterX="0.5" CenterY="0.5"/>
+                                            <TranslateTransform/>
+                                        </TransformGroup>
+                                    </LinearGradientBrush.RelativeTransform>
+                                    <GradientStop Color="#282D37" Offset="0"/>
+                                    <GradientStop Color="#282D37" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <Border.Effect>
+                                <DropShadowEffect Color="Black"
+                  ShadowDepth="3"
+                  BlurRadius="5"
+                  Opacity="0.4"/>
+                            </Border.Effect>
+                        </Border>
+                    </ControlTemplate>
+                </GroupBox.Template>
+            </GroupBox>
+
+            <GroupBox x:Name="gbxRam"
+          BorderThickness="0"
+          Margin="137,139,611,250"
+          Background="Transparent"
+          Padding="0"
+          UseLayoutRounding="False">
+
+                <!-- Fondo con esquinas redondeadas -->
+                <Border CornerRadius="15"
+            BorderBrush="Transparent"
+            BorderThickness="1"
+            SnapsToDevicePixels="True" Height="238">
+
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                            <LinearGradientBrush.RelativeTransform>
+                                <TransformGroup>
+                                    <ScaleTransform CenterX="0.5" CenterY="0.5"/>
+                                    <SkewTransform CenterX="0.5" CenterY="0.5"/>
+                                    <RotateTransform Angle="270" CenterX="0.5" CenterY="0.5"/>
+                                    <TranslateTransform/>
+                                </TransformGroup>
+                            </LinearGradientBrush.RelativeTransform>
+                            <GradientStop Color="#282D37" Offset="0"/>
+                            <GradientStop Color="#282D37" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="Black"
+                  ShadowDepth="3"
+                  BlurRadius="5"
+                  Opacity="0.4"/>
+                    </Border.Effect>
+                    <!-- Contenido real -->
+                    <Grid Margin="10">
+
+                        <Canvas x:Name="ramCanvas"
+                    Margin="45,48,10,10"
+                    Background="Transparent"/>
+
+                        <TextBlock x:Name="txtRamValue"
+                           Foreground="#A6F0FF"
+                           FontWeight="SemiBold"
+                           FontSize="12"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Top"
+                           Margin="0,2,8,0"/>
+
+                        <TextBlock Text="0 MB"
+                            FontSize="10"
+                            Foreground="#FF707070"
+                            HorizontalAlignment="Left" Margin="15,180,0,-13" Width="35"/>
+
+                        <TextBlock x:Name="lblRamUSague" Text="10 MB"
+                            FontSize="10"
+                            Foreground="#FF707070"
+                            HorizontalAlignment="Left" Margin="10,42,0,158" Width="46"/>
+                        <TextBlock x:Name="lblRamUSagueDos" Text="10 MB"
+                            FontSize="10"
+                            Foreground="#FF707070"
+                            HorizontalAlignment="Left" Margin="10,112,0,88" Width="46" RenderTransformOrigin="0.511,-1.036"/>
+                    </Grid>
+                </Border>
+            </GroupBox>
+
+            <Label x:Name="lblTitleDashboard" Content="Dashboard" HorizontalAlignment="Left" Margin="137,91,0,0" VerticalAlignment="Top" AutomationProperties.Name="" AutomationProperties.HelpText="" Foreground="White" FontSize="25" FontWeight="Bold"/>
+
+            <Button x:Name="btnExit"
+                Background="#141420"
+                BorderBrush="#141420"
+                BorderThickness="1"
+                ToolTip="Cerrar aplicación"
+                Cursor="Hand"
+                Padding="0"
+                Margin="18,606,1192,20" 
+                Click="btnExit_Click_1">
+
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                    BorderBrush="{TemplateBinding BorderBrush}"
+                    BorderThickness="{TemplateBinding BorderThickness}"
+                    CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+                <Grid RenderTransformOrigin="0.5,0.5" Height="23" Width="28">
+                    <Path x:Name="IconPath"
+              Data="M10,4 H6 A2,2 0 0 0 4,6 V18 A2,2 0 0 0 6,20 H10
+                    M14,16 L18,12 L14,8 M18,12 H8"
+              Stroke="#3E3F49"
+              StrokeThickness="1.8"
+              StrokeEndLineCap="Round"
+              StrokeStartLineCap="Round"
+              Stretch="Uniform"
+              HorizontalAlignment="Center"
+              VerticalAlignment="Center"/>
+                </Grid>
+
+                <Button.Triggers>
+                    <EventTrigger RoutedEvent="MouseEnter">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconPath"
+                                    Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                    To="#1BA1AB"
+                                    Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+
+                    <EventTrigger RoutedEvent="MouseLeave">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconPath"
+                                    Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                    To="#3E3F49"
+                                    Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Button.Triggers>
+            </Button>
+
+            <!--======================================= panel buttons ======================================-->
+            <StackPanel Orientation="Vertical"
+            Background="Transparent"
+            VerticalAlignment="Top"
+            Margin="10,156,1184,0"
+            Width="50">
+
+                <!-- Inicio -->
+                <Button x:Name="btnHome"
+            Background="Transparent"
+            BorderBrush="Transparent"
+            BorderThickness="1"
+            Cursor="Hand"
+            Padding="0"
+            Height="45"
+            Margin="0,5,0,5" Click="btnHome_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+
+                    <Grid RenderTransformOrigin="0.5,0.5" Height="23" Width="23">
+                        <Path x:Name="IconHome"
+                  Data="M10,3 L3,9 L3,19 A2,2 0 0 0 5,21 H9 V13 H15 V21 H19 A2,2 0 0 0 21,19 V9 L14,3 Z"
+                  Stroke="#1BA1AB"
+                  StrokeThickness="1.8"
+                  StrokeEndLineCap="Round"
+                  StrokeStartLineCap="Round"
+                  Fill="Transparent"
+                  Stretch="Uniform"/>
+                    </Grid>
+
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconHome"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB"
+                                        Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconHome"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB"
+                                        Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+
+                <!-- Estadísticas -->
+                <Button x:Name="btnDetails" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+             Cursor="Hand" Padding="0" Height="45" Margin="0,5,0,5" Click="btnDetails_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                    <Grid Height="23" Width="23">
+                        <Path x:Name="IconStats"
+                  Data="M5,19 L5,10 M10,19 L10,5 M15,19 L15,8 M20,19 L20,12"
+                  Stroke="#3E3F49" StrokeThickness="1.8"
+                  StrokeEndLineCap="Round" StrokeStartLineCap="Round"/>
+                    </Grid>
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconStats"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconStats"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#3E3F49" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+
+                <!-- Lista -->
+                <Button x:Name="btnResponse" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+            Cursor="Hand" Padding="0" Height="45" Margin="0,5,0,5" Click="btnResponse_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                    <Grid Height="23" Width="23">
+                        <Path x:Name="IconList"
+                  Data="M5,6 H19 M5,12 H19 M5,18 H19"
+                  Stroke="#3E3F49" StrokeThickness="1.8"
+                  StrokeEndLineCap="Round" StrokeStartLineCap="Round"/>
+                    </Grid>
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconList"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconList"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#3E3F49" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+
+                <!-- Capas -->
+                <Button x:Name="btnFiles" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+            Cursor="Hand" Padding="0" Height="45" Margin="0,5,0,5" Click="btnFiles_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                    <Grid Height="23" Width="23">
+                        <Path x:Name="IconLayers"
+                  Data="M12,3 L2,9 L12,15 L22,9 Z M2,15 L12,21 L22,15"
+                  Stroke="#3E3F49" StrokeThickness="1.8"
+                  StrokeEndLineCap="Round" StrokeStartLineCap="Round" Fill="Transparent"/>
+                    </Grid>
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconLayers"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconLayers"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#3E3F49" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+
+                <!-- Configuración -->
+                <Button x:Name="btnSettings" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+            Cursor="Hand" Padding="0" Height="45" Margin="0,5,0,5" Click="btnSettings_Click">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                    <Grid Height="13" Width="12">
+                        <Path x:Name="IconSettings"
+                  Data="M12,8 A4,4 0 1 0 12,16 A4,4 0 1 0 12,8 M3,12 H5 M19,12 H21 M12,3 V5 M12,19 V21 M4.2,4.2 L5.6,5.6 M18.4,18.4 L19.8,19.8 M18.4,5.6 L19.8,4.2 M4.2,19.8 L5.6,18.4"
+                  Stroke="#3E3F49" StrokeThickness="1.8"
+                  StrokeEndLineCap="Round" StrokeStartLineCap="Round" Fill="Transparent" Margin="-8,-7,-6,-6" Stretch="Fill"/>
+                    </Grid>
+                    <Button.Triggers>
+                        <EventTrigger RoutedEvent="MouseEnter">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconSettings"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#1BA1AB" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                        <EventTrigger RoutedEvent="MouseLeave">
+                            <BeginStoryboard>
+                                <Storyboard>
+                                    <ColorAnimation Storyboard.TargetName="IconSettings"
+                                        Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                                        To="#3E3F49" Duration="0:0:0.2"/>
+                                </Storyboard>
+                            </BeginStoryboard>
+                        </EventTrigger>
+                    </Button.Triggers>
+                </Button>
+
+            </StackPanel>
+
+            <Line X1="0" Y1="0" X2="0" Y2="{Binding ActualHeight, RelativeSource={RelativeSource AncestorType=Grid}}"
+              Stroke="#2E323C"
+              StrokeThickness="1"
+              StrokeStartLineCap="Round"
+              StrokeEndLineCap="Round"
+              HorizontalAlignment="Left"
+              Margin="65,64,0,53"/>
+
+            <!--======================================= buttons acciones ======================================-->
+            <Button x:Name="btnCorreosFiltrar" Style="{StaticResource CardButtonStyle}" Margin="137,420,920,20" Click="btnCorreosFiltrar_Click">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,10">
+                        <TextBlock Text="01" FontSize="30" FontWeight="Bold" Foreground="#FFFFFF" HorizontalAlignment="Left"/>
+                        <TextBlock Text="📨" FontSize="20" HorizontalAlignment="Right" Foreground="#FFA0A0A0"/>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Margin="0,5,0,10" Cursor="Hand">
+                        <TextBlock Text="Filtrar Correos"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="#FFFFFF"
+                       Margin="0,0,0,5"/>
+                        <TextBlock Text="Filtra todos los correos existentes dentro de archivos .txt"
+                       FontSize="12"
+                       TextWrapping="Wrap"
+                       Foreground="#FFA0A0A0"/>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Text="Clic para seleccionar acción"
+                   FontSize="10"
+                   Foreground="#FF707070"
+                   HorizontalAlignment="Left"/>
+                </Grid>
+            </Button>
+            <Button x:Name="btnRucFiltrar" Style="{StaticResource CardButtonStyle}" Margin="567,420,490,20" Click="btnRucFiltrar_Click">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,10">
+                        <TextBlock Text="03" FontSize="30" FontWeight="Bold" Foreground="#FFFFFF" HorizontalAlignment="Left"/>
+                        <TextBlock Text="📦" FontSize="20" HorizontalAlignment="Right" Foreground="#FFA0A0A0"/>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Margin="0,5,0,10">
+                        <TextBlock Text="Filtrar Ruc"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="#FFFFFF"
+                       Margin="0,0,0,5"/>
+                        <TextBlock Text="Filtra todos los rucs existentes dentro de archivos de texto"
+                       FontSize="12"
+                       TextWrapping="Wrap"
+                       Foreground="#FFA0A0A0"/>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Text="Clic para seleccionar acción"
+                   FontSize="10"
+                   Foreground="#FF707070"
+                   HorizontalAlignment="Left"/>
+                </Grid>
+            </Button>
+            <Button x:Name="btnUsersFiltrar" Style="{StaticResource CardButtonStyle}" Margin="352,420,705,20" Click="btnUsersFiltrar_Click">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,10">
+                        <TextBlock Text="02" FontSize="30" FontWeight="Bold" Foreground="#FFFFFF" HorizontalAlignment="Left"/>
+                        <TextBlock Text="👥" FontSize="20" HorizontalAlignment="Right" Foreground="#FFA0A0A0"/>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Margin="0,5,0,10">
+                        <TextBlock Text="Filtrar Usuarios"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="#FFFFFF"
+                       Margin="0,0,0,5"/>
+                        <TextBlock Text="Busca todos los nombre de usuarios existentes en lso archivos de texto."
+                       FontSize="12"
+                       TextWrapping="Wrap"
+                       Foreground="#FFA0A0A0"/>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Text="Clic para seleccionar acción"
+                   FontSize="10"
+                   Foreground="#FF707070"
+                   HorizontalAlignment="Left"/>
+                </Grid>
+            </Button>
+
+            <Button x:Name="btnDniFiltrar" Style="{StaticResource CardButtonStyle}" Margin="779,420,278,20" Click="btnDniFiltrar_Click">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,10">
+                        <TextBlock Text="04" FontSize="30" FontWeight="Bold" Foreground="#FFFFFF" HorizontalAlignment="Left"/>
+                        <TextBlock Text="📄" FontSize="20" HorizontalAlignment="Right" Foreground="#FFA0A0A0"/>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Margin="0,5,0,10">
+                        <TextBlock Text="Filtrar DNI"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="#FFFFFF"
+                       Margin="0,0,0,5"/>
+                        <TextBlock Text="Busca todos los número de DNI existentes en lso archivos de texto."
+                       FontSize="12"
+                       TextWrapping="Wrap"
+                       Foreground="#FFA0A0A0"/>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Text="Clic para seleccionar acción"
+                   FontSize="10"
+                   Foreground="#FF707070"
+                   HorizontalAlignment="Left"/>
+                </Grid>
+            </Button>
+
+
+            <Button x:Name="btnPersonalizadoFiltrar" Style="{StaticResource CardButtonStyle}" Margin="995,420,62,20" Click="btnPersonalizadoFiltrar_Click">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,10">
+                        <TextBlock Text="05" FontSize="30" FontWeight="Bold" Foreground="#FFFFFF" HorizontalAlignment="Left"/>
+                        <TextBlock Text="🔎" FontSize="20" HorizontalAlignment="Right" Foreground="#FFA0A0A0"/>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Margin="0,5,0,10">
+                        <TextBlock Text="Filtro Personalizado"
+                       FontSize="17"
+                       FontWeight="SemiBold"
+                       Foreground="#FFFFFF"
+                       Margin="0,0,0,5"/>
+                        <TextBlock Text="Busca lo que desees con un regex creado por tí."
+                       FontSize="12"
+                       TextWrapping="Wrap"
+                       Foreground="#FFA0A0A0"/>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="2" Text="Clic para seleccionar acción"
+                   FontSize="10"
+                   Foreground="#FF707070"
+                   HorizontalAlignment="Left"/>
+                </Grid>
+            </Button>
+
+            <Button x:Name="btnWeb" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+ Cursor="" Padding="0" Margin="1154,24,39,582" Click="btnWeb_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+            BorderBrush="{TemplateBinding BorderBrush}"
+            BorderThickness="{TemplateBinding BorderThickness}"
+            CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+                <Grid Height="28" Width="28">
+                    <Path x:Name="IconStats2"
+      Data="M6 5 C6 5.4 13.5 5.4 22 5  M3.3 18 C3 5 3 2 9 2  M9 2 L 20 2  M3.3 18 C3.3 18 3 22 9 22 M9 22 L 22 22   C22 22 24.5 22 25 18  M25 18 L 25 7  C25 7 25 2.2 20 2"
+      Stroke="#F0F0F0" StrokeThickness="1.8"
+      StrokeEndLineCap="Round" StrokeStartLineCap="Round"/>
+                </Grid>
+                <Button.Triggers>
+                    <EventTrigger RoutedEvent="MouseEnter">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats2"
+                            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                            To="#46B1B9" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                    <EventTrigger RoutedEvent="MouseLeave">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats2"
+                            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+                            To="#F0F0F0" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Button.Triggers>
+            </Button>
+            <Line X1="0" Y1="0" X2="0" Y2="{Binding ActualHeight, RelativeSource={RelativeSource AncestorType={x:Type Grid}}}"
+                Stroke="#2E323C"
+                StrokeThickness="2"
+                StrokeStartLineCap="Round"
+                StrokeEndLineCap="Round"
+                HorizontalAlignment="Left"
+                Margin="198,211,0,287"/>
+            <Button x:Name="btnApiAnuncios" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+                 Cursor="" Padding="0" Margin="1103,24,90,582" Click="btnApiAnuncios_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="{x:Type Button}">
+                        <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+                <Grid Height="28" Width="28">
+                    <Path x:Name="IconStats1"
+                        Data="M8 8 C7 8 13.5 -5 20 8   M8 7 C7 8 9 13 4 17   M20 8 C20 8 20 13 24 17  M24 17 C24 17 15 25 4 17    M18 23 C18 23 15 25 10 23"
+                        Stroke="#F0F0F0" StrokeThickness="1.8"
+                        StrokeEndLineCap="Round" StrokeStartLineCap="Round"/>
+                </Grid>
+                <Button.Triggers>
+                    <EventTrigger RoutedEvent="MouseEnter">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats1"
+            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+            To="#46B1B9" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                    <EventTrigger RoutedEvent="MouseLeave">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats1"
+            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+            To="#F0F0F0" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Button.Triggers>
+            </Button>
+            <Button x:Name="btnApiNotifications" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+                Cursor="" Padding="0" Margin="1047,24,146,582" Click="btnApiNotifications_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="{x:Type Button}">
+                        <Border Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+                <Grid Height="28" Width="28">
+                    <Path x:Name="IconStats3"
+                        Data="M6 5 C6,5 13.5 15.4 22 5  M3.3 18 C3 5 3 2 9 2  M9 2 L 20 2  M3.3 18 C3.3 18 3 22 9 22 M9 22 L 22 22   C22 22 24.5 22 25 18  M25 18 L 25 7  C25 7 25 2.2 20 2"
+                        Stroke="#F0F0F0" StrokeThickness="1.8"
+                        StrokeEndLineCap="Round" StrokeStartLineCap="Round"/>
+                </Grid>
+                <Button.Triggers>
+                    <EventTrigger RoutedEvent="MouseEnter">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats3"
+            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+            To="#46B1B9" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                    <EventTrigger RoutedEvent="MouseLeave">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ColorAnimation Storyboard.TargetName="IconStats3"
+            Storyboard.TargetProperty="(Path.Stroke).(SolidColorBrush.Color)"
+            To="#F0F0F0" Duration="0:0:0.2"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Button.Triggers>
+            </Button>
+            <Image HorizontalAlignment="Left" Height="179" Margin="724,201,0,0" VerticalAlignment="Top" Width="430" Stretch="Fill" Source="/Resources/WorldMap.png"/>
+            <Image x:Name="picAmericaCen" HorizontalAlignment="Left" Height="20" Margin="794,274,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png" RenderTransformOrigin="-0.667,-1.19"/>
+            <Image x:Name="picAmericaNor" HorizontalAlignment="Left" Height="21" Margin="809,220,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png"/>
+            <Image x:Name="picAfrica" HorizontalAlignment="Left" Height="22" Margin="936,282,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png"/>
+            <Image x:Name="picOceania" HorizontalAlignment="Left" Height="22" Margin="1068,306,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png"/>
+            <Image x:Name="picAsia" HorizontalAlignment="Left" Height="22" Margin="1012,230,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png"/>
+            <Image x:Name="picAmericaSur" HorizontalAlignment="Left" Height="20" Margin="842,308,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png" RenderTransformOrigin="-0.667,-1.19"/>
+            <Image x:Name="picEuropa" HorizontalAlignment="Left" Height="22" Margin="939,230,0,0" VerticalAlignment="Top" Width="30" Stretch="Fill" Source="/Resources/globo.png"/>
+
+            <Border
+    Height="40"
+    CornerRadius="11,0,30,0"
+    Background="#142833"
+    SnapsToDevicePixels="True"
+    Margin="663,158,428,456">
+                <Border.Effect>
+
+                    <DropShadowEffect
+            Color="#555555"
+            BlurRadius="10"
+                        
+            ShadowDepth="0"
+            Opacity="0.6"/>
+                </Border.Effect>
+
+                <TextBox Text="Mapa Mundo"
+             Foreground="#E8F0F2"
+             FontSize="14"
+             FontWeight="Bold"
+             Background="Transparent"
+             BorderThickness="0"
+             Padding="10,5"
+             VerticalContentAlignment="Center"
+             HorizontalContentAlignment="Center"
+             CaretBrush="#00FFFF">
+                    <TextBox.Clip>
+                        <PathGeometry>
+                            <PathFigure StartPoint="0,0">
+                                <LineSegment Point="180,0"/>
+                                <LineSegment Point="180,30"/>
+                                <LineSegment Point="170,40"/>
+                                <LineSegment Point="0,40"/>
+                                <LineSegment Point="0,0"/>
+                            </PathFigure>
+                        </PathGeometry>
+                    </TextBox.Clip>
+                </TextBox>
+            </Border>
+            <Border SnapsToDevicePixels="True" Margin="146,15,837,573" CornerRadius="11,11,30,11" Background="#142833" Cursor="">
+
+                <Border.Effect
+
+        >
+
+                    <DropShadowEffect
+
+            ShadowDepth="0" Opacity="0.6" Color="#555555" BlurRadius="10"/>
+
+                </Border.Effect>
+
+
+
+                <Grid>
+                    <TextBox x:Name="tbxtext" Text="No tiene cuenta"
+                        Foreground="#E8F0F2"
+                        FontSize="14"
+                        FontWeight="Bold"
+                        Background="Transparent"
+                        BorderThickness="0"
+                        Padding="10,5"
+                        VerticalContentAlignment="Center"
+                        HorizontalContentAlignment="Center"
+                        CaretBrush="#00FFFF" Margin="84,1,0,33">
+                        <TextBox.Clip>
+                            <PathGeometry Figures="M0,0 L180,0 L180,30 L170,40 L0,40 L0,0"/>
+                        </TextBox.Clip>
+                    </TextBox>
+                    <TextBox x:Name="tbxLicencia" Text="Sin licencia"
+                    Foreground="#E8F0F2"
+                    FontSize="12"
+                    FontWeight="Normal"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Padding="10,5"
+                    VerticalContentAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    CaretBrush="#00FFFF" Margin="84,24,0,10" Cursor="">
+                        <TextBox.Clip>
+                            <PathGeometry Figures="M0,0 L180,0 L180,30 L170,40 L0,40 L0,0"/>
+                        </TextBox.Clip>
+                    </TextBox>
+                    <Grid Width="45" Height="45" Margin="19,10,0,0">
+
+                        <Ellipse Stroke="#33AE99" StrokeThickness="2" Margin="-94,-6,93,5"/>
+                        <Image x:Name="imgAvatar" Source="{Binding UserImage}" Stretch="Fill" Margin="-94,-6,93,5">
+                            <Image.Clip>
+                                <EllipseGeometry Center="22.5,22.5" RadiusX="22.5" RadiusY="22.5"/>
+                            </Image.Clip>
+                        </Image>
+                    </Grid>
+                </Grid>
+            </Border>
+            <Border
+                Height="40"
+                CornerRadius="11,0,30,0"
+                Background="#142833"
+                SnapsToDevicePixels="True"
+                Margin="146,151,945,463">
+                <Border.Effect>
+
+                    <DropShadowEffect
+                        Color="#555555"
+                        BlurRadius="10"
+                        
+                        ShadowDepth="0"
+                        Opacity="0.6"/>
+                </Border.Effect>
+
+                <TextBox Text="Uso de ram"
+                    Foreground="#E8F0F2"
+                    FontSize="14"
+                    FontWeight="Bold"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    Padding="10,5"
+                    VerticalContentAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    CaretBrush="#00FFFF" Margin="0,0,37,0">
+                    <TextBox.Clip>
+                        <PathGeometry Figures="M0,0 L180,0 L180,30 L170,40 L0,40 L0,0"/>
+                    </TextBox.Clip>
+                </TextBox>
+            </Border>
+            <Image x:Name="picLogo" HorizontalAlignment="Left" Height="39" Margin="14,13,0,0" VerticalAlignment="Top" Width="38" Stretch="Fill" Source="/Resources/logo.png"/>
+            <Label x:Name="lblHora" Content="05 noviembre" HorizontalAlignment="Left" Margin="640,23,0,0" VerticalAlignment="Top" AutomationProperties.Name="" AutomationProperties.HelpText="" Foreground="White" FontSize="15" FontWeight="Bold" Height="30" Width="56" IsEnabled="False"/>
+            <Label x:Name="lblAño" Content="2026" HorizontalAlignment="Left" Margin="641,44,0,0" VerticalAlignment="Top" AutomationProperties.Name="" AutomationProperties.HelpText="" Foreground="White" FontSize="10" FontWeight="Bold" Height="30" Width="83" Cursor=""/>
+            <TextBlock
+                FontSize="10"
+                Foreground="#FF4A4A71"
+                HorizontalAlignment="Left" Margin="588,642,0,-2" Cursor="" Text="© 2026 Cesar Augusto"/>
+
+        </Grid>
+    </Border>
+</Window>
